@@ -1,0 +1,124 @@
+.shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.shell-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: #e8e8e8;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+.shell-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.shell-nav {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.shell-nav-link {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  color: #a0a0b0;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s, background 0.2s;
+}
+
+.shell-nav-link:hover {
+  color: #e8e8e8;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.shell-nav-link.active {
+  color: #7c9ce0;
+  background: rgba(124, 156, 224, 0.15);
+}
+
+.shell-main {
+  flex: 1;
+  padding: 1.5rem;
+}
+
+.shell-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  color: #666;
+}
+
+.shell-home {
+  max-width: 560px;
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.shell-home h2 {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+  color: #1a1a2e;
+}
+
+.shell-home p {
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.shell-cta {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(135deg, #5b7fd6 0%, #4a6bc2 100%);
+  color: white;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.shell-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(91, 127, 214, 0.4);
+}
+
+/* Error boundary (production-ready) */
+.error-boundary {
+  max-width: 480px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 12px;
+  color: #991b1b;
+  text-align: center;
+}
+
+.error-boundary h2 {
+  font-size: 1.25rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.error-boundary p {
+  margin: 0 0 1rem 0;
+  font-size: 0.95rem;
+}
+
+.error-boundary a {
+  color: #5b7fd6;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.error-boundary a:hover {
+  text-decoration: underline;
+}

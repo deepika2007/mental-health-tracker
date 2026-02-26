@@ -1,0 +1,128 @@
+.page {
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.header {
+  margin-bottom: 1rem;
+}
+
+.backBtn {
+  padding: 0.5rem 0;
+  background: none;
+  border: none;
+  color: var(--mt-accent);
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.backBtn:hover {
+  text-decoration: underline;
+}
+
+.card {
+  background: var(--mt-surface);
+  border-radius: var(--mt-radius);
+  padding: 1.5rem;
+  box-shadow: var(--mt-shadow);
+  border: 1px solid var(--mt-border);
+}
+
+.moodRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.emoji {
+  font-size: 2rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--mt-text);
+}
+
+.date {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--mt-text-muted);
+  margin-bottom: 1rem;
+}
+
+.meta {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 0 0 1rem 0;
+  padding: 1rem 0;
+  border-top: 1px solid var(--mt-border);
+  border-bottom: 1px solid var(--mt-border);
+}
+
+.meta div {
+  margin: 0;
+}
+
+.meta dt {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--mt-text-muted);
+  margin: 0 0 0.25rem 0;
+}
+
+.meta dd {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.noteSection {
+  margin-bottom: 1rem;
+}
+
+.noteSection h2 {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--mt-text-muted);
+  margin: 0 0 0.5rem 0;
+}
+
+.noteSection p {
+  margin: 0;
+  padding: 0.75rem;
+  background: var(--mt-bg);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.actions {
+  padding-top: 0.5rem;
+}
+
+.deleteBtn {
+  padding: 0.5rem 1rem;
+  background: transparent;
+  border: 1px solid #c85050;
+  color: #c85050;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.deleteBtn:hover {
+  background: rgba(200, 80, 80, 0.1);
+}
+
+.notFound {
+  color: var(--mt-text-muted);
+  margin-bottom: 1rem;
+}

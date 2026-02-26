@@ -1,0 +1,135 @@
+.page {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 0.25rem 0;
+}
+
+.subtitle {
+  color: var(--mt-text-muted);
+  margin: 0 0 1.5rem 0;
+  font-size: 0.95rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.fieldset label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.moodRow {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.moodBtn,
+.moodBtnActive {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 12px;
+  border: 2px solid var(--mt-border);
+  background: var(--mt-surface);
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s, transform 0.2s;
+}
+
+.moodBtn:hover {
+  border-color: var(--mt-accent);
+  background: var(--mt-accent-soft);
+}
+
+.moodBtnActive {
+  border-color: var(--mt-accent);
+  background: var(--mt-accent-soft);
+  transform: scale(1.05);
+}
+
+.slider {
+  width: 100%;
+  height: 8px;
+  border-radius: 4px;
+  accent-color: var(--mt-accent);
+}
+
+.input {
+  width: 100%;
+  max-width: 120px;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--mt-border);
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--mt-border);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.submit {
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(135deg, #5e81ac 0%, #4a6a8c 100%);
+  color: white;
+  border: none;
+  border-radius: var(--mt-radius);
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.submit:hover:not(:disabled) {
+  opacity: 0.95;
+  transform: translateY(-1px);
+}
+
+.submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.saved {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.savedEmoji {
+  display: inline-block;
+  width: 4rem;
+  height: 4rem;
+  line-height: 4rem;
+  background: var(--mt-success);
+  color: white;
+  border-radius: 50%;
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.saved p {
+  color: var(--mt-text-muted);
+  margin: 0;
+}

@@ -1,0 +1,24 @@
+{
+  "name": "micro-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Microfrontend architecture - Host shell and remote apps",
+  "scripts": {
+    "install:all": "npm install && cd shell && npm install && cd ../mood-tracker && npm install",
+    "build:all": "npm run build --workspaces --if-present",
+    "dev:shell": "npm run dev -w shell",
+    "dev:mood-tracker": "npm run dev -w mood-tracker",
+    "dev": "concurrently \"npm run dev:shell\" \"npm run dev:mood-tracker\"",
+    "build:shell": "npm run build -w shell",
+    "build:mood-tracker": "npm run build -w mood-tracker",
+    "preview:shell": "npm run preview -w shell",
+    "preview:mood-tracker": "npm run preview -w mood-tracker"
+  },
+  "workspaces": [
+    "shell",
+    "mood-tracker"
+  ],
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

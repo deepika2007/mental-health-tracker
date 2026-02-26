@@ -1,0 +1,60 @@
+:root {
+  --mt-bg: #f8f9fc;
+  --mt-surface: #ffffff;
+  --mt-border: #e8eaef;
+  --mt-text: #1a1d26;
+  --mt-text-muted: #5a5f73;
+  --mt-accent: #5e81ac;
+  --mt-accent-soft: rgba(94, 129, 172, 0.15);
+  --mt-success: #7ba872;
+  --mt-warning: #d4a574;
+  --mt-radius: 12px;
+  --mt-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.mood-tracker * {
+  box-sizing: border-box;
+}
+
+.mood-tracker {
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: var(--mt-text);
+  background: var(--mt-bg);
+  min-height: 100%;
+}
+
+/* Error boundary (production-ready) */
+.mood-tracker-error-boundary {
+  max-width: 480px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 12px;
+  color: #991b1b;
+  text-align: center;
+}
+
+.mood-tracker-error-boundary h2 {
+  font-size: 1.25rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.mood-tracker-error-boundary p {
+  margin: 0 0 1rem 0;
+  font-size: 0.95rem;
+}
+
+.mood-tracker-error-boundary button {
+  padding: 0.5rem 1rem;
+  background: var(--mt-accent);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.mood-tracker-error-boundary button:hover {
+  opacity: 0.9;
+}
